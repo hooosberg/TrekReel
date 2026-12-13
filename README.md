@@ -54,6 +54,15 @@ Most map-to-3D workflows force you to stitch together QGIS, BlenderGIS, heightma
 
 ## Direct Download (v2.2.0)
 
+### Homebrew (macOS · Recommended)
+
+```bash
+brew install --cask hooosberg/tap/trekreel
+```
+
+Signed with Apple Developer ID and notarized for both Apple Silicon and Intel Macs.
+
+
 | Platform | Architecture | Installer | Notes |
 |---|---|---|---|
 | **macOS** | Apple Silicon (M1 / M2 / M3 / M4) | [`TrekReel-2.2.0-arm64.dmg`](https://github.com/hooosberg/TrekReel/releases/latest/download/TrekReel-2.2.0-arm64.dmg) | Signed & Apple Notarized `.dmg` |
