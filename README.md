@@ -10,6 +10,9 @@
   <img src="https://img.shields.io/badge/Pricing-Free_Core_%2B_$39.99_One--Time-f59e0b?style=for-the-badge" alt="Pricing">
 </p>
 
+> [!NOTE]
+> **Official Releases, Documentation & Issue Tracker (Closed-Source Software)**: This public repository hosts macOS & Windows release packages, SHA-256 checksums, product documentation, and issue tracking for **TrekReel**. The application source code is proprietary and maintained privately.
+
 <p align="center">
   <img src="assets/00_compare_nyc_centralpark.jpg" alt="Satellite Map to 4-Color .3MF 3D-Printable Model — NYC Central Park" width="96%">
 </p>
